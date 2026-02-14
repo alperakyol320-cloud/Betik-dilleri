@@ -1,0 +1,12 @@
+dizi=['alper','ahmet','mehmet']
+def veli(sist):
+    sayac=0
+    try:
+        while True:
+            y=sist[sayac]
+            sayac+=1
+    except:
+        pass
+    return sayac
+def Tekil(deger):
+    if deger%2==0
